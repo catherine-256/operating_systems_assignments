@@ -1,4 +1,4 @@
-// Classwork 1: Temperature Conversion
+// Class work One
 
 fn main() {
     let temp_celsius = 56.0;

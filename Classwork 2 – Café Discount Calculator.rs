@@ -1,4 +1,4 @@
-// Assignment 2: Electricity Bill Discount
+// Class work Two
 
 fn main() {
     let bill: f64 = 12_000.0;

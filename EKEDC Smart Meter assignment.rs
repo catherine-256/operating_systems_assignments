@@ -1,4 +1,4 @@
-// Assignment 1: Electricity Bill Calculator
+// Assignment One
 
 use std::io;
 
